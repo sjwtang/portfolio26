@@ -92,8 +92,7 @@ export default function HomePage() {
             color: "#302A27",
           }}
         >
-          Shirley makes complex products clear, usable, and a little more
-          delightful.
+          Shirley creates meaningful experiences that inspire, empower, and make a lasting impact.
         </p>
         <p
           style={{
