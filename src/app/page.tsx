@@ -102,7 +102,7 @@ export default function HomePage() {
             color: "#302A27",
           }}
         >
-          Most recently, she designed{" "}
+          Previously, she designed{" "}
           <span className="intro-highlight">AI-assisted workflows</span> at{" "}
           <a
             className="link-blue"

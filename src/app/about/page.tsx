@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 const experience = [
-  { role: "UX Designer", rest: "@ Oracle (2026 - Present)" },
+  { role: "UX Designer", rest: "@ Oracle (2026)" },
   { role: "UX Design Intern", rest: "@ Oracle (2025)" },
   { role: "UX Designer", rest: "@ GoodMaps (2022 – 2024)" },
   { role: "UX Design & Research Intern", rest: "@ GoodMaps (2022)" },
