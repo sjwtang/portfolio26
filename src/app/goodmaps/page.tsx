@@ -368,85 +368,91 @@ export default function GoodMapsPage() {
           </p>
         </CaseTextBlock>
 
-        <hr className="case-divider" />
+        <section
+          className="gm-final-designs-section"
+          aria-labelledby="final-shipped-designs"
+        >
+          <div className="case-shell gm-final-designs-inner">
+            <CaseTextBlock>
+              <CaseSectionLabel>THE SOLUTION</CaseSectionLabel>
+              <h2 id="final-shipped-designs">
+                Navigation to explore and route indoors
+              </h2>
+            </CaseTextBlock>
 
-        <CaseTextBlock>
-          <h2 id="final-shipped-designs">Final shipped designs</h2>
-        </CaseTextBlock>
-
-        <div className="gm-screens">
-          <div className="gm-screen">
-            <PhoneFrame>
-              <ExpandableImage
-                src="/images/gm-screen-map.png"
-                alt="Mobile screen displaying indoor map"
-                width={219}
-                height={474}
-              />
-            </PhoneFrame>
-            <div className="gm-screen-copy">
-              <p className="gm-screen-title">Explore building maps</p>
-              <p className="gm-screen-desc">
-                Check in to a building to access and explore its indoor map
-              </p>
+            <div className="gm-screens">
+              <div className="gm-screen">
+                <PhoneFrame>
+                  <ExpandableImage
+                    src="/images/gm-screen-map.png"
+                    alt="Mobile screen displaying indoor map"
+                    width={219}
+                    height={474}
+                  />
+                </PhoneFrame>
+                <div className="gm-screen-copy">
+                  <p className="gm-screen-title">Explore building maps</p>
+                  <p className="gm-screen-desc">
+                    Check in to a building to access and explore its indoor map
+                  </p>
+                </div>
+              </div>
+              <div className="gm-screen">
+                <PhoneFrame>
+                  <ExpandableImage
+                    src="/images/gm-screen-dir.png"
+                    alt="Mobile screen displaying directory of destinations"
+                    width={219}
+                    height={474}
+                  />
+                </PhoneFrame>
+                <div className="gm-screen-copy">
+                  <p className="gm-screen-title">Find indoor destinations</p>
+                  <p className="gm-screen-desc">
+                    Use the directory or map to browse through all destinations
+                    in the building
+                  </p>
+                </div>
+              </div>
+              <div className="gm-screen">
+                <PhoneFrame>
+                  <ExpandableImage
+                    src="/images/gm-screen-route.png"
+                    alt="Mobile screen displaying route preview"
+                    width={219}
+                    height={474}
+                  />
+                </PhoneFrame>
+                <div className="gm-screen-copy">
+                  <p className="gm-screen-title">Preview routes</p>
+                  <p className="gm-screen-desc">
+                    Select a destination and choose a desired route type to
+                    begin the route
+                  </p>
+                </div>
+              </div>
+              <div className="gm-screen">
+                <PhoneFrame>
+                  <ExpandableImage
+                    src="/images/gm-screen-nav.png"
+                    alt="Mobile screen displaying turn by turn directions"
+                    width={219}
+                    height={474}
+                  />
+                </PhoneFrame>
+                <div className="gm-screen-copy">
+                  <p className="gm-screen-title">
+                    Follow the turn-by-turn directions
+                  </p>
+                  <p className="gm-screen-desc">
+                    Use the directions and arrows overlaid on the path to reach
+                    your destination
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
-          <div className="gm-screen">
-            <PhoneFrame>
-              <ExpandableImage
-                src="/images/gm-screen-dir.png"
-                alt="Mobile screen displaying directory of destinations"
-                width={219}
-                height={474}
-              />
-            </PhoneFrame>
-            <div className="gm-screen-copy">
-              <p className="gm-screen-title">Find indoor destinations</p>
-              <p className="gm-screen-desc">
-                Use the directory or map to browse through all destinations in
-                the building
-              </p>
-            </div>
-          </div>
-          <div className="gm-screen">
-            <PhoneFrame>
-              <ExpandableImage
-                src="/images/gm-screen-route.png"
-                alt="Mobile screen displaying route preview"
-                width={219}
-                height={474}
-              />
-            </PhoneFrame>
-            <div className="gm-screen-copy">
-              <p className="gm-screen-title">Preview routes</p>
-              <p className="gm-screen-desc">
-                Select a destination and choose a desired route type to begin
-                the route
-              </p>
-            </div>
-          </div>
-          <div className="gm-screen">
-            <PhoneFrame>
-              <ExpandableImage
-                src="/images/gm-screen-nav.png"
-                alt="Mobile screen displaying turn by turn directions"
-                width={219}
-                height={474}
-              />
-            </PhoneFrame>
-            <div className="gm-screen-copy">
-              <p className="gm-screen-title">
-                Follow the turn-by-turn directions
-              </p>
-              <p className="gm-screen-desc">
-                Use the directions and arrows overlaid on the path to reach your
-                destination
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <hr className="case-divider" />
+        </section>
 
         <CaseTextBlock>
           <h2>Impact</h2>

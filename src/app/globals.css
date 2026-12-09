@@ -1870,14 +1870,20 @@ img {
   }
 }
 
-.oracle-final-designs-section {
+.oracle-final-designs-section,
+.gm-final-designs-section,
+.acme-final-designs-section,
+.np-final-designs-section {
   width: 100vw;
   margin-left: calc(50% - 50vw);
   padding-block: 50px;
   background: #f1eae2;
 }
 
-.oracle-final-designs-inner {
+.oracle-final-designs-inner,
+.gm-final-designs-inner,
+.acme-final-designs-inner,
+.np-final-designs-inner {
   display: flex;
   flex-direction: column;
   gap: 50px;

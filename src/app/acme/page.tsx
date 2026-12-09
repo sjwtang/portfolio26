@@ -362,11 +362,7 @@ export default function AcmePage() {
             investigator&apos;s impact across categories of performance,
             finance, collaboration, and growth.
           </p>
-          <p>
-            To address these concerns, I added an assist entry point to the
-            dashboard, explored different visualizations, and continued iterating
-            on designs and optimizing the experience based on the feedback.
-          </p>
+
         </CaseTextBlock>
 
         <CaseImage
@@ -377,32 +373,43 @@ export default function AcmePage() {
           framed
           caption="Pain points uncovered during stakeholder meeting"
         />
+        <p>
+          To address these concerns, I added an assist entry point to the
+          dashboard, explored different visualizations, and continued iterating
+          on designs and optimizing the experience based on the feedback.
+        </p>
+        <section
+          className="acme-final-designs-section"
+          aria-labelledby="final-shipped-designs"
+        >
+          <div className="case-shell acme-final-designs-inner">
+            <CaseTextBlock>
+              <CaseSectionLabel>THE SOLUTION</CaseSectionLabel>
+              <h2 id="final-shipped-designs">
+                A dashboard that facilitates case resolution and performance
+                growth
+              </h2>
+            </CaseTextBlock>
 
-        <hr className="case-divider" />
-
-        <CaseTextBlock>
-          <h2 id="final-shipped-designs">Final shipped designs</h2>
-        </CaseTextBlock>
-
-        <div className="acme-finals">
-          {finals.map((item) => (
-            <div key={item.src} className="acme-final">
-              <ExpandableImage
-                src={item.src}
-                alt={item.alt}
-                width={item.width}
-                height={item.height}
-                style={{ width: 662, maxWidth: "100%", height: "auto" }}
-              />
-              <div className="acme-final-copy">
-                <p className="acme-final-title">{item.title}</p>
-                <p className="acme-final-desc">{item.description}</p>
-              </div>
+            <div className="acme-finals">
+              {finals.map((item) => (
+                <div key={item.src} className="acme-final">
+                  <ExpandableImage
+                    src={item.src}
+                    alt={item.alt}
+                    width={item.width}
+                    height={item.height}
+                    style={{ width: 662, maxWidth: "100%", height: "auto" }}
+                  />
+                  <div className="acme-final-copy">
+                    <p className="acme-final-title">{item.title}</p>
+                    <p className="acme-final-desc">{item.description}</p>
+                  </div>
+                </div>
+              ))}
             </div>
-          ))}
-        </div>
-
-        <hr className="case-divider" />
+          </div>
+        </section>
 
         <CaseTextBlock>
           <CaseSectionLabel>REFLECTION</CaseSectionLabel>

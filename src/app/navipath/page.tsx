@@ -395,31 +395,39 @@ export default function NaviPathPage() {
           </p>
         </CaseTextBlock>
 
-        <hr className="case-divider" />
+        <section
+          className="np-final-designs-section"
+          aria-labelledby="final-shipped-designs"
+        >
+          <div className="case-shell np-final-designs-inner">
+            <CaseTextBlock>
+              <CaseSectionLabel>THE SOLUTION</CaseSectionLabel>
+              <h2 id="final-shipped-designs">
+                Streamlining an assisted mitoses search workflow
+              </h2>
+            </CaseTextBlock>
 
-        <CaseTextBlock>
-          <h2 id="final-shipped-designs">Final shipped designs</h2>
-        </CaseTextBlock>
-
-        <div className="np-final">
-          <ExpandableImage
-            src="/images/np-final.png"
-            alt="Final NaviPath interface"
-            width={546}
-            height={314}
-            style={{ width: 546, maxWidth: "100%", height: "auto" }}
-          />
-          <div className="np-final-copy">
-            <p className="np-final-title">Identifying Mitoses using NaviPath</p>
-            <p className="np-final-desc">
-              AI recommendations and flexibility in toggling various cellular
-              criteria enhance the ability to find areas of mitoses in digitized
-              tissue scans.
-            </p>
+            <div className="np-final">
+              <ExpandableImage
+                src="/images/np-final.png"
+                alt="Final NaviPath interface"
+                width={546}
+                height={314}
+                style={{ width: 546, maxWidth: "100%", height: "auto" }}
+              />
+              <div className="np-final-copy">
+                <p className="np-final-title">
+                  Identifying Mitoses using NaviPath
+                </p>
+                <p className="np-final-desc">
+                  AI recommendations and flexibility in toggling various
+                  cellular criteria enhance the ability to find areas of
+                  mitoses in digitized tissue scans.
+                </p>
+              </div>
+            </div>
           </div>
-        </div>
-
-        <hr className="case-divider" />
+        </section>
 
         <CaseTextBlock>
           <CaseSectionLabel>REFLECTION</CaseSectionLabel>
