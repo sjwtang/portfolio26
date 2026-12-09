@@ -236,17 +236,19 @@ export default function AcmePage() {
         <CaseTextBlock>
           <p>
             To further outline the tasks that investigators need to complete, I
-            identified Jobs To Be Done:
+            identified Jobs To Be Done, including: resolve a case, flag a case,
+            escalate a case, flag model, complete game, complete training, and
+            request assist on case.
           </p>
         </CaseTextBlock>
 
         <CaseImage
           src="/images/acme-jtbd.png"
           alt="Jobs to be done diagram for fraud investigators"
-          width={2720}
-          height={1838}
+          width={1132}
+          height={768}
           framed
-          caption="JTBD includes: resolve a case, flag a case, escalate a case, flag model, complete game, complete training, and request assist on case"
+          caption="Resolve a case JTBD"
         />
 
         <hr className="case-divider" />

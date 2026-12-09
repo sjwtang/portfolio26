@@ -6,6 +6,8 @@ const projects: {
   href: string;
   image: string;
   imageAlt: string;
+  imageWidth?: number;
+  imageHeight?: number;
   background?: string;
   badge: string;
   badgeWidth: number;
@@ -20,8 +22,8 @@ const projects: {
 }[] = [
     {
       href: "/oracle-hcm",
-      image: "/images/oracle-card-device.png",
-      background: "/images/oracle-card-bg.jpg",
+      image: "/images/oracle-card-device.webp",
+      background: "/images/oracle-card-bg.avif",
       imageAlt: "Mobile calendar where nurses select shifts",
       badge: "/images/oracle-badge.png",
       badgeWidth: 63,
@@ -33,8 +35,8 @@ const projects: {
     },
     {
       href: "/goodmaps",
-      image: "/images/goodmaps-card-device.png",
-      background: "/images/goodmaps-card-bg.jpg",
+      image: "/images/goodmaps-card-device.webp",
+      background: "/images/goodmaps-card-bg.avif",
       imageAlt: "Mobile indoor navigation route",
       badge: "/images/goodmaps-badge.png",
       badgeWidth: 41,
@@ -51,7 +53,9 @@ const projects: {
     {
       href: "/acme",
       image: "/images/acme-card-device.png",
-      background: "/images/acme-card-bg.jpg",
+      imageWidth: 1235,
+      imageHeight: 768,
+      background: "/images/acme-card-bg.avif",
       imageAlt: "Desktop fraud investigation dashboard with charts and case table",
       badge: "/images/acme-badge.png",
       badgeWidth: 95,
@@ -64,7 +68,9 @@ const projects: {
     {
       href: "/navipath",
       image: "/images/navipath-card-device.png",
-      background: "/images/navipath-card-bg.jpg",
+      imageWidth: 1347,
+      imageHeight: 768,
+      background: "/images/navipath-card-bg.avif",
       imageAlt: "Laptop showing AI-assisted mitosis search on a tissue scan",
       badge: "/images/navipath-badge.png",
       badgeWidth: 99,
@@ -146,7 +152,8 @@ export default function HomePage() {
                       width={1485}
                       height={1329}
                       className="project-item-bg"
-                      unoptimized
+                      sizes="(max-width: 768px) calc(100vw - 40px), 678px"
+                      unoptimized={project.href === "/acme" || project.href === "/navipath"}
                     />
                     <span className="project-item-grain" aria-hidden="true" />
                   </>
@@ -154,13 +161,16 @@ export default function HomePage() {
                 <Image
                   src={project.image}
                   alt={project.imageAlt}
-                  width={1485}
-                  height={1329}
+                  width={project.imageWidth ?? 1485}
+                  height={project.imageHeight ?? 1329}
                   className={
                     project.background
                       ? `project-item-image project-item-device${project.href === "/acme" ? " acme-card-device" : project.href === "/goodmaps" ? " gm-card-device" : ""}`
                       : "project-item-image"
                   }
+                  sizes="(max-width: 768px) calc(100vw - 40px), 678px"
+                  quality={100}
+                  unoptimized={project.href === "/acme" || project.href === "/navipath"}
                 />
                 {project.imageBadge ? (
                   <span

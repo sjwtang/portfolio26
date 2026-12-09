@@ -41,8 +41,8 @@ export default function OraclePage() {
               </li>
               <li>
                 <strong>Outcome:</strong> My proposed approach was incorporated
-                into the HCM team&apos;s aspirational designs, influencing
-                product vision and direction.
+                into the Human Capital Management (HCM) team&apos;s aspirational
+                designs, influencing product vision and direction.
               </li>
             </ul>
             <div className="case-tldr-actions">
@@ -124,29 +124,42 @@ export default function OraclePage() {
           <CaseSectionLabel>RESEARCH</CaseSectionLabel>
           <h2>Nurses face a complex, error-prone scheduling process</h2>
           <p>
-            There were 3 main pain points that I used to motivate my design
-            solutions. These pain points included:
+            Based on the UXR team's findings, there were 3 main pain points that I used to motivate my design
+            solutions. These included:
           </p>
           <ol className="oracle-pain-list">
-            <li>Current workflows are not efficient and error-prone</li>
-            <li>There is a constant concern of accidentally overscheduling</li>
-            <li>Strategizing and comparing shifts is mentally exhausting</li>
+            <li>Current workflows for choosing shifts are inefficient and error-prone</li>
+            <li>There is a constant concern of accidentally overscheduling shifts</li>
+            <li>Strategizing and comparing alternate shift options is mentally exhausting</li>
           </ol>
+          <p>
+            With shifts ranging from day, evening, and night, nurses have to consider their personal needs and preferences, while also ensuring they are meeting requirements.
+          </p>
         </CaseTextBlock>
 
         <CaseImage
-          src="/images/oracle-research-workflow.png"
-          alt="Existing calendar tools lack an ability to visualize shift commitments at a glance"
-          width={2231}
-          height={789}
-          caption="Nurses unable to effectively plan and visualize their scheduling commitments"
           framed
-          unoptimized
-        />
+          frameClassName="oracle-research-comparison"
+          caption="Nurses unable to effectively plan and visualize their scheduling commitments"
+        >
+          <p>
+            Existing tools lack an ability to visualize shift commitments at a
+            glance
+          </p>
+          <ExpandableImage
+            src="/images/oracle-research-calendar.png"
+            alt="Monthly work calendar showing daily shifts and a list of time-off requests"
+            width={1237}
+            height={726}
+            fillTrigger
+            unoptimized
+            style={{ width: "100%", height: "auto" }}
+          />
+        </CaseImage>
 
         <CaseTextBlock>
           <p>
-            To address these pain points, I needed to design a tool that will help
+            To address these challenges, I needed to design a tool that would help
             nurses plan ahead, while giving them the freedom and control to choose
             the shifts they want and understand where they are committed to work.
           </p>
@@ -163,94 +176,136 @@ export default function OraclePage() {
 
         <CaseTextBlock>
           <p>
-            Using Amanda Polks, a registered nurse, as my persona: Amanda&apos;s
-            primary goal is to select the shifts she wants to work in order to
-            have a work schedule that fits with her personal life.
+            Using a registered nurse as my persona, the nurse's
+            primary goal is to build a work schedule that fits with personal life.
           </p>
           <p>
-            In order to achieve her primary goals, some sub goals that will help
-            Amanda include:
+            In order to achieve this primary goal, sub goals that will help include:
           </p>
-          <ol>
+          <ul>
             <li>
-              Viewing and comparing all available shifts to choose the best match
-              based on shift needs and preferences
+              <strong className="text-semibold">
+                Viewing and comparing all available shifts
+              </strong>{" "}
+              to choose the best match based on shift needs and preferences
             </li>
             <li>
-              Visualizing shifts she&apos;s signing up for to understand when
-              she&apos;s committed to work
+              <strong className="text-semibold">Visualizing shifts</strong> to
+              understand commitments to work
             </li>
             <li>
-              Meeting scheduling requirements to maintain compliance with hospital
-              rules and state laws
+              <strong className="text-semibold">
+                Meeting scheduling requirements
+              </strong>{" "}
+              to maintain compliance with hospital rules and state laws
             </li>
             <li>
-              Getting help identifying suitable shifts for her so she can make
-              informed decisions about her schedule
+              <strong className="text-semibold">
+                Getting help identifying suitable shifts
+              </strong>{" "}
+              to make informed decisions about a schedule
             </li>
-          </ol>
+          </ul>
         </CaseTextBlock>
 
         <hr className="case-divider" />
 
         <CaseTextBlock>
           <CaseSectionLabel>IDEATION</CaseSectionLabel>
-          <h2>From first draft explorations to a final direction</h2>
+          <h2>Exploring concepts to better visualize shifts using a bird's-eye view</h2>
           <p>
-            I explored initial concepts, incorporated
-            design review feedback from fellow designers and stakeholders, and
-            refined the experience to better support nurses&apos; scheduling needs.
-            Ultimately, we leaned towards a direction that adopted both a full
-            month and week view, to allow nurses to understand their schedules at
-            a high level and to delve deeper into each week if desired.
+            Initial ideas focused on helping improve the experience when viewing shifts across a period. Through design reviews, I explored ways to balance a high-level overview with the ability to inspect individual weeks.
           </p>
         </CaseTextBlock>
 
-        <CaseImage
-          src="/images/oracle-wireframes.png"
-          alt="Three rows of mobile screens: initial primary month view concepts, concepts after design reviews, and high-fidelity month-to-week shift selection"
-          width={2507}
-          height={4455}
-          caption="Concept iterations: initial ideas to a final design direction"
-          framed
-          quality={100}
-          unoptimized
-        />
+        <div className="oracle-wireframe-stack">
+          <CaseImage
+            framed
+            caption="Initial exploration: month view with shift selection popup"
+          >
+            <div className="oracle-wireframe-image">
+              <ExpandableImage
+                src="/images/oracle-concept-wireframes.png"
+                alt="Early nurse self-scheduling concepts showing a month calendar and shift selection details"
+                width={768}
+                height={801}
+                fillTrigger
+                unoptimized
+                style={{ width: "100%", height: "auto" }}
+              />
+            </div>
+          </CaseImage>
+
+          <CaseImage
+            framed
+            caption="Final design direction: month view with week drill down"
+          >
+            <div className="oracle-wireframe-image">
+              <ExpandableImage
+                src="/images/oracle-final-design-direction.png"
+                alt="Final nurse self-scheduling design direction showing a month calendar and week view shift details"
+                width={768}
+                height={800}
+                fillTrigger
+                unoptimized
+                style={{ width: "100%", height: "auto" }}
+              />
+            </div>
+          </CaseImage>
+        </div>
 
         <CaseTextBlock>
-          <h2>Utilizing AI to recommend schedules and propose alternatives</h2>
           <p>
-            Due to complex scheduling requirements and personal needs, I explored
+            Because presenting a calendar of shifts and drilling down to a week view would provide optimal viewing space for nurses to understand overall commitments and browse detailed shift information on demand, I adopted a combined month to week view.
+          </p>
+        </CaseTextBlock>
+        <CaseTextBlock>
+          <h2>Enhancing the scheduling experience with AI-assisted workflows</h2>
+          <p>
+            Given the nature of scheduling requirements and personal needs, there was an opportunity to explore
             how AI could help surface viable scheduling options to{" "}
             <strong>
               reduce the initial manual work of building a schedule from scratch
             </strong>
-            . Instead of
-            nurses choosing individual shifts for each scheduling period, the
-            system can automatically recommend a schedule of shifts based on the
-            nurse&apos;s known preferences, seniority status, department and
-            hospital&apos;s needs, state laws, and more.
+            .
+          </p>
+          <p>
+            Instead of nurses starting from an empty schedule, I proposed that the
+            system can automatically recommend a schedule and indicate days with compatible shifts based on known preferences, needs and requirements.
           </p>
         </CaseTextBlock>
 
         <CaseImage
-          src="/images/oracle-ai-recommended.png"
-          alt="Two phone screens showing a work calendar to start self-scheduling and an AI-recommended October schedule, with a callout that days with AI-detected compatible shifts have a colorful border"
-          width={1549}
-          height={854}
-          caption="View AI-recommended schedule"
           framed
-          quality={100}
-          unoptimized
-        />
+          frameClassName="oracle-ai-schedule-comparison"
+          caption="View AI-recommended schedule and compatible shift days"
+        >
+          <ExpandableImage
+            src="/images/oracle-ai-recommended.png"
+            alt="Two phone screens showing self-scheduling calendars, with a callout highlighting an AI-compatible shift"
+            width={850}
+            height={768}
+            fillTrigger
+            quality={100}
+            unoptimized
+            style={{ width: "100%", height: "auto" }}
+          />
+          <p>
+            Days with AI-detected compatible shifts are marked with colorful
+            borders
+          </p>
+        </CaseImage>
 
         <CaseTextBlock>
           <p>
-            What happens if a nurse has a new constraint to account for that
-            wasn&apos;t considered in the initial recommended schedule? Aside from
-            retaining the ability to make manual edits, I designed a workflow to
-            allow nurses to dynamically generate new, optimized schedules via
-            natural language. Nurses can{" "}
+            <em>
+              What happens if a nurse has a new constraint that
+              wasn&apos;t considered in the initial recommended schedule?
+            </em>
+          </p>
+          <p>
+            To account for this use case, I also designed a workflow to
+            help dynamically generate new, optimized schedule alternatives using a prompt. This way, nurses can{" "}
             <strong>
               quickly adjust complex schedules without manually searching for
               compatible shifts, while ensuring their scheduling requirements are
@@ -259,102 +314,101 @@ export default function OraclePage() {
             .
           </p>
           <p>
-            For example, if Amanda wanted to update her preferences or could no
-            longer work a scheduled day, she could simply specify her needs and
-            the system can present some alternative schedules for her to take on.
+            For example, if a nurse could no
+            longer work a scheduled day, they could simply add this constraint and the system can propose new scheduling options that avoid putting shifts in conflict.
           </p>
         </CaseTextBlock>
 
         <CaseImage
-          src="/images/oracle-ai-edits.png"
-          alt="Two phone screens showing a nurse specifying desired scheduling requirements and AI proposing optimal scheduling alternatives"
-          width={1947}
-          height={859}
-          caption="Edit and generate alternate schedules by prompting"
           framed
-          quality={100}
-          unoptimized
-        />
-
-        <hr className="case-divider" />
-
+          frameClassName="oracle-ai-schedule-comparison"
+          caption="Use AI to edit and generate alternate schedules that match personal requirements"
+        >
+          <div className="oracle-ai-edits-image">
+            <ExpandableImage
+              src="/images/oracle-ai-edits.png"
+              alt="Two phone screens showing a nurse prompting for a schedule change and reviewing generated alternatives"
+              width={768}
+              height={798}
+              fillTrigger
+              quality={100}
+              unoptimized
+              style={{ width: "100%", height: "auto" }}
+            />
+          </div>
+          <p>
+            Optimal scheduling alternatives can be generated based on new
+            requirements
+          </p>
+        </CaseImage>
         <CaseTextBlock>
-          <h2 id="final-designs">Final designs</h2>
+          <p>
+            The final experience brings together intuitive shift selection, clear schedule visualization, and AI-assisted recommendations. Nurses can plan their schedules with greater visibility while maintaining control over their scheduling decisions.
+          </p>
         </CaseTextBlock>
 
-        <div className="acme-finals">
-          <div className="acme-final oracle-final">
-            <ExpandableImage
-              src="/images/oracle-identify-shifts.png"
-              alt="Two phone screens showing a month calendar of selected shifts and a day view with recommended shifts and staffing insights"
-              width={1465}
-              height={897}
-              quality={100}
-              unoptimized
-              fillTrigger
-              style={{ width: "100%", height: "auto" }}
-            />
-            <div className="acme-final-copy">
-              <p className="acme-final-title">
-                Easily identify suitable shifts and visualize schedule
-              </p>
-              <p className="acme-final-desc">
-                Nurses can pick shifts based on recommendations and understand
-                where they are committing to work
-              </p>
-            </div>
-          </div>
-          <div className="acme-final oracle-final">
-            <ExpandableImage
-              src="/images/oracle-stay-in-control.png"
-              alt="Scheduling interface showing nurses can edit and generate alternative schedules with AI"
-              width={1291}
-              height={899}
-              quality={100}
-              unoptimized
-              fillTrigger
-              style={{ width: "100%", height: "auto" }}
-            />
-            <div className="acme-final-copy">
-              <p className="acme-final-title">
-                Stay in control without doing the heavy lifting
-              </p>
-              <p className="acme-final-desc">
-                Nurses can leverage AI to make edits and generate different
-                scheduling options
-              </p>
-            </div>
-          </div>
-          <div className="acme-final oracle-final">
-            <ExpandableImage
-              src="/images/oracle-meet-requirements.png"
-              alt="Scheduling interface showing compliance with hospital, department, and state requirements"
-              width={807}
-              height={897}
-              quality={100}
-              unoptimized
-              fillTrigger
-              className="oracle-meet-requirements-image"
-              style={{ width: "100%", height: "auto" }}
-            />
-            <div className="acme-final-copy">
-              <p className="acme-final-title">
-                Meet scheduling requirements
-              </p>
-              <p className="acme-final-desc">
-                Nurses can ensure their schedules follow hospital and department
-                rules, and state laws
-              </p>
-            </div>
-          </div>
-        </div>
+        <section
+          className="oracle-final-designs-section"
+          aria-labelledby="final-designs"
+        >
+          <div className="case-shell oracle-final-designs-inner">
+            <CaseTextBlock>
+              <h2 id="final-designs">Final designs</h2>
+            </CaseTextBlock>
 
-        <hr className="case-divider" />
+            <div className="acme-finals">
+              <div className="acme-final oracle-final oracle-final-horizontal">
+                <div className="oracle-final-horizontal-image">
+                  <ExpandableImage
+                    src="/images/oracle-identify-shifts.gif"
+                    alt="Animated phone mockup showing a nurse's self-scheduling calendar and suitable shifts"
+                    width={438}
+                    height={894}
+                    unoptimized
+                    fillTrigger
+                    style={{ width: "100%", height: "auto" }}
+                  />
+                </div>
+                <div className="acme-final-copy">
+                  <p className="acme-final-title">
+                    Easily identify suitable shifts and visualize schedules
+                  </p>
+                  <p className="acme-final-desc">
+                    Nurses can pick shifts based on recommendations and
+                    understand where they are committing to work
+                  </p>
+                </div>
+              </div>
+              <div className="acme-final oracle-final oracle-final-horizontal">
+                <div className="oracle-final-horizontal-image">
+                  <ExpandableImage
+                    src="/images/oracle-stay-in-control.gif"
+                    alt="Animated phone mockup showing a nurse's self-scheduling calendar"
+                    width={438}
+                    height={894}
+                    unoptimized
+                    fillTrigger
+                    style={{ width: "100%", height: "auto" }}
+                  />
+                </div>
+                <div className="acme-final-copy">
+                  <p className="acme-final-title">
+                    Stay in control without doing the heavy lifting
+                  </p>
+                  <p className="acme-final-desc">
+                    Nurses can leverage AI to make edits and generate different
+                    scheduling options
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
 
         <CaseTextBlock>
           <h2>Impact</h2>
           <p>
-            My approach was adopted into the Human Capital Management (HCM)
+            My approach was adopted into the
             team&apos;s aspirational designs, influencing the
             vision and product direction.
           </p>

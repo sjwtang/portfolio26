@@ -14,7 +14,7 @@ const publications = [
     title:
       "“Evaluating an AI-enhanced power wheelchair obstacle alert system: Effects of multimodal warning design on warning-response behavior”",
     venue: "– Transportation Research Part F: Traffic Psychology and Behaviour (2026)",
-    href: "https://www-sciencedirect-com.libaccess.sjlibrary.org/science/article/pii/S1369847826002962",
+    href: "https://www.sciencedirect.com/science/article/pii/S1369847826002962",
   },
   {
     title:
@@ -27,12 +27,17 @@ const publications = [
       "“Navigation Assistance Via Haptic Technology for Blind or Low-Vision Users: A Scoping Review”",
     venue:
       "– Proceedings of the Human Factors and Ergonomics Society (2025)",
-    href: "https://journals-sagepub-com.libaccess.sjlibrary.org/doi/10.1177/10711813251360706",
+    href: "https://journals.sagepub.com/doi/10.1177/10711813251360706",
   },
   {
     title:
       "“Augmenting Pathologists with NaviPath: Design and Evaluation of a Human-AI Collaborative Navigation System”",
-    venue: "– ACM CHI Conference, Honorable Mention (2023)",
+    venue: (
+      <>
+        – ACM CHI Conference (2023) <span aria-hidden="true">•</span>{" "}
+        <em>Honorable Mention</em>
+      </>
+    ),
     href: "https://dl.acm.org/doi/10.1145/3544548.3580694",
   },
 ];
@@ -47,8 +52,8 @@ const recognition = [
     rest: "– Volunteer, ERG & Campus Events, Oracle (2025)",
   },
   {
-    title: "BU Forge Catalyst Designathon",
-    rest: "– Creative Arts Track, Honorable Mention (2022)",
+    title: "Catalyst UI/UX Designathon: Honorable Mention",
+    rest: "– Creative Arts Track, BU Forge (2022)",
   },
 ];
 

@@ -154,11 +154,12 @@ export default function NaviPathPage() {
         <CaseImage
           src="/images/np-persona.png"
           alt="Pathology resident persona"
-          width={762}
-          height={564}
+          width={1024}
+          height={757}
           caption="Pathology resident persona"
           framed
           objectFit="cover"
+          unoptimized
         />
 
         <hr className="case-divider" />
