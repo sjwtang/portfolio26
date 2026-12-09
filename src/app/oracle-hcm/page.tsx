@@ -124,7 +124,7 @@ export default function OraclePage() {
           <CaseSectionLabel>RESEARCH</CaseSectionLabel>
           <h2>Nurses face a complex, error-prone scheduling process</h2>
           <p>
-            Based on the UXR team's findings, there were 3 main pain points that I used to motivate my design
+            Based on the UXR team&apos;s findings, there were 3 main pain points that I used to motivate my design
             solutions. These included:
           </p>
           <ol className="oracle-pain-list">
@@ -176,7 +176,7 @@ export default function OraclePage() {
 
         <CaseTextBlock>
           <p>
-            Using a registered nurse as my persona, the nurse's
+            Using a registered nurse as my persona, the nurse&apos;s
             primary goal is to build a work schedule that fits with personal life.
           </p>
           <p>
@@ -212,7 +212,7 @@ export default function OraclePage() {
 
         <CaseTextBlock>
           <CaseSectionLabel>IDEATION</CaseSectionLabel>
-          <h2>Exploring concepts to better visualize shifts using a bird's-eye view</h2>
+          <h2>Exploring concepts to better visualize shifts using a bird&apos;s-eye view</h2>
           <p>
             Initial ideas focused on helping improve the experience when viewing shifts across a period. Through design reviews, I explored ways to balance a high-level overview with the ability to inspect individual weeks.
           </p>
