@@ -30,10 +30,11 @@ export function Header() {
         <div className="site-header-bar">
           <Link href="/" className="site-header-brand" aria-label="Shirley Tang">
             <Image
-              src="/images/site-name.png"
+              src="/images/site-name.webp"
               alt="Shirley Tang"
               width={1024}
               height={454}
+              priority
               unoptimized
               className="site-header-name"
             />

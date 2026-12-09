@@ -42,6 +42,7 @@ type ExpandableImageProps = {
   style?: CSSProperties;
   caption?: string;
   quality?: number;
+  sizes?: string;
   unoptimized?: boolean;
 };
 
@@ -56,6 +57,7 @@ export function ExpandableImage({
   style,
   caption,
   quality,
+  sizes,
   unoptimized = false,
 }: ExpandableImageProps) {
   const [open, setOpen] = useState(false);
@@ -117,6 +119,7 @@ export function ExpandableImage({
           height={height}
           priority={priority}
           quality={quality}
+          sizes={sizes}
           unoptimized={unoptimized}
           className={className}
           style={style}

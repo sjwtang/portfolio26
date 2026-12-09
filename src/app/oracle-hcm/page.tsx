@@ -142,10 +142,15 @@ export default function OraclePage() {
           frameClassName="oracle-research-comparison"
           caption="Nurses unable to effectively plan and visualize their scheduling commitments"
         >
-          <p>
-            Existing tools lack an ability to visualize shift commitments at a
-            glance
-          </p>
+          <div className="oracle-research-copy">
+            <p className="acme-final-title">
+              Lack of scheduling clarity
+            </p>
+            <p className="oracle-image-comparison-copy">
+              Existing tools make it difficult to visualize upcoming shifts and
+              understand schedule availability at a glance
+            </p>
+          </div>
           <ExpandableImage
             src="/images/oracle-research-calendar.png"
             alt="Monthly work calendar showing daily shifts and a list of time-off requests"
@@ -277,9 +282,17 @@ export default function OraclePage() {
 
         <CaseImage
           framed
-          frameClassName="oracle-ai-schedule-comparison"
+          frameClassName="oracle-ai-schedule-comparison oracle-ai-schedule-text-left"
           caption="View AI-recommended schedule and compatible shift days"
         >
+          <div className="oracle-ai-schedule-copy">
+            <p>
+              <strong>A smarter starting point for scheduling</strong>
+            </p>
+            <p className="oracle-image-comparison-copy">
+              AI identifies additional compatible shifts, highlighting available options directly on the calendar
+            </p>
+          </div>
           <ExpandableImage
             src="/images/oracle-ai-recommended.png"
             alt="Two phone screens showing self-scheduling calendars, with a callout highlighting an AI-compatible shift"
@@ -290,10 +303,6 @@ export default function OraclePage() {
             unoptimized
             style={{ width: "100%", height: "auto" }}
           />
-          <p>
-            Days with AI-detected compatible shifts are marked with colorful
-            borders
-          </p>
         </CaseImage>
 
         <CaseTextBlock>
@@ -336,10 +345,16 @@ export default function OraclePage() {
               style={{ width: "100%", height: "auto" }}
             />
           </div>
-          <p>
-            Optimal scheduling alternatives can be generated based on new
-            requirements
-          </p>
+          <div className="oracle-ai-schedule-copy">
+            <p>
+              <strong>Schedules that adapt to changing needs</strong>
+            </p>
+            <p className="oracle-image-comparison-copy">
+              Nurses can introduce new scheduling constraints or preferences,
+              and AI generates alternative schedules that accommodate their
+              updated requirements
+            </p>
+          </div>
         </CaseImage>
         <CaseTextBlock>
           <p>
@@ -353,14 +368,15 @@ export default function OraclePage() {
         >
           <div className="case-shell oracle-final-designs-inner">
             <CaseTextBlock>
-              <h2 id="final-designs">Final designs</h2>
+              <CaseSectionLabel>THE SOLUTION</CaseSectionLabel>
+              <h2 id="final-designs">More control, less scheduling effort</h2>
             </CaseTextBlock>
 
             <div className="acme-finals">
               <div className="acme-final oracle-final oracle-final-horizontal">
                 <div className="oracle-final-horizontal-image">
                   <ExpandableImage
-                    src="/images/oracle-identify-shifts.gif"
+                    src="/images/oracle-identify-shifts.webp"
                     alt="Animated phone mockup showing a nurse's self-scheduling calendar and suitable shifts"
                     width={438}
                     height={894}
@@ -382,7 +398,7 @@ export default function OraclePage() {
               <div className="acme-final oracle-final oracle-final-horizontal">
                 <div className="oracle-final-horizontal-image">
                   <ExpandableImage
-                    src="/images/oracle-stay-in-control.gif"
+                    src="/images/oracle-stay-in-control.webp"
                     alt="Animated phone mockup showing a nurse's self-scheduling calendar"
                     width={438}
                     height={894}

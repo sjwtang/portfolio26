@@ -52,7 +52,7 @@ const projects: {
     },
     {
       href: "/acme",
-      image: "/images/acme-card-device.png",
+      image: "/images/acme-card-device-lossless.webp",
       imageWidth: 1235,
       imageHeight: 768,
       background: "/images/acme-card-bg.avif",
@@ -67,7 +67,7 @@ const projects: {
     },
     {
       href: "/navipath",
-      image: "/images/navipath-card-device.png",
+      image: "/images/navipath-card-device-lossless.webp",
       imageWidth: 1347,
       imageHeight: 768,
       background: "/images/navipath-card-bg.avif",

@@ -63,7 +63,7 @@ export default function AboutPage() {
       <section className="about-hero">
         <div className="about-hero-copy">
           <Image
-            src="/images/about-hello.png"
+            src="/images/about-hello.webp"
             alt="Hey :) it's great to meet you virtually"
             width={1024}
             height={301}
@@ -74,7 +74,7 @@ export default function AboutPage() {
         </div>
         <div className="about-hero-portrait">
           <Image
-            src="/images/about-portrait.png"
+            src="/images/about-portrait.webp"
             alt="it's me, Shirley"
             width={819}
             height={761}
@@ -119,7 +119,7 @@ export default function AboutPage() {
 
         <figure className="about-doodle">
           <Image
-            src="/images/about-doodle.png"
+            src="/images/about-doodle.webp"
             alt="I'm inspired! This means a lot.. I feel empowered!"
             width={1024}
             height={221}
@@ -154,7 +154,7 @@ export default function AboutPage() {
           <div className="about-hobbies-tile">
             <div className="about-hobby about-hobby--flower">
               <Image
-                src="/images/hobbies/flower.png"
+                src="/images/hobbies/flower.webp"
                 alt=""
                 fill
                 sizes="(max-width: 900px) 30vw, 195px"
@@ -164,7 +164,7 @@ export default function AboutPage() {
             </div>
             <div className="about-hobby about-hobby--beach">
               <Image
-                src="/images/hobbies/beach.png"
+                src="/images/hobbies/beach.webp"
                 alt=""
                 fill
                 sizes="(max-width: 900px) 30vw, 195px"
@@ -194,10 +194,10 @@ export default function AboutPage() {
               <div className="about-hobby-dance-media">
                 {/* unoptimized keeps the GIF animated */}
                 <Image
-                  src="/images/hobbies/dance.gif"
+                  src="/images/hobbies/dance.webp"
                   alt="Dancing"
-                  width={800}
-                  height={1732}
+                  width={360}
+                  height={779}
                   unoptimized
                   className="about-hobby-dance-img"
                 />
@@ -214,7 +214,7 @@ export default function AboutPage() {
             </div>
             <Image
               className="about-hobby-overlay"
-              src="/images/hobbies/overlay.png"
+              src="/images/hobbies/overlay.webp"
               alt=""
               width={2224}
               height={1668}

@@ -9,6 +9,11 @@ type MetaPair = {
   value: string;
 };
 
+const CASE_IMAGE_SIZES =
+  "(max-width: 800px) calc(100vw - 48px), (max-width: 1920px) 58.334vw, 1305px";
+const CASE_FRAMED_IMAGE_SIZES =
+  "(max-width: 800px) calc(100vw - 80px), (max-width: 900px) calc(58.334vw - 32px), (max-width: 1920px) calc(58.334vw - 64px), 1241px";
+
 export function CaseHero({
   title,
   subtitle,
@@ -17,6 +22,7 @@ export function CaseHero({
   imageWidth,
   imageHeight,
   imageQuality,
+  imageSizes,
   imageUnoptimized = false,
   framed = false,
   divider = true,
@@ -41,6 +47,7 @@ export function CaseHero({
   imageWidth: number;
   imageHeight: number;
   imageQuality?: number;
+  imageSizes?: string;
   imageUnoptimized?: boolean;
   framed?: boolean;
   divider?: boolean;
@@ -79,6 +86,14 @@ export function CaseHero({
         height={imageHeight}
         priority
         quality={imageQuality}
+        sizes={
+          imageSizes ??
+          (isFullBleed
+            ? "100vw"
+            : isSplit
+              ? "(max-width: 800px) calc(100vw - 48px), 29.167vw"
+              : CASE_IMAGE_SIZES)
+        }
         unoptimized={imageUnoptimized}
         fillTrigger={!framed || Boolean(heroFooter) || isSplit || isFullBleed}
         style={{
@@ -251,6 +266,7 @@ export function CaseImage({
   imageStyle,
   objectFit,
   quality,
+  sizes,
   unoptimized = false,
   children,
 }: {
@@ -266,6 +282,7 @@ export function CaseImage({
   imageStyle?: CSSProperties;
   objectFit?: CSSProperties["objectFit"];
   quality?: number;
+  sizes?: string;
   unoptimized?: boolean;
   children?: ReactNode;
 }) {
@@ -295,6 +312,10 @@ export function CaseImage({
               fillTrigger
               caption={caption}
               quality={quality}
+              sizes={
+                sizes ??
+                (framed ? CASE_FRAMED_IMAGE_SIZES : CASE_IMAGE_SIZES)
+              }
               unoptimized={unoptimized}
               style={{
                 width: "100%",

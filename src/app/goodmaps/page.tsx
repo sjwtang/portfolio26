@@ -115,10 +115,11 @@ export default function GoodMapsPage() {
           style={{ width: "fit-content", maxWidth: "100%", marginLeft: "auto", marginRight: "auto" }}
         >
           <ExpandableImage
-            src="/images/gm-research.gif"
+            src="/images/gm-research.webp"
             alt="Research session collage"
             width={835}
             height={469}
+            unoptimized
             style={{ width: 835, maxWidth: "100%", height: "auto" }}
           />
         </figure>
@@ -504,11 +505,12 @@ export default function GoodMapsPage() {
         <figure className="case-figure gm-routing">
           <PhoneFrame>
             <ExpandableImage
-              src="/images/gm-routing.gif"
+              src="/images/gm-routing.webp"
               alt="Gif of routing through a conference hall"
               width={219}
               height={475}
               caption="Routing at NAIDEX accessibility conference"
+              unoptimized
             />
           </PhoneFrame>
           <figcaption className="case-caption">
