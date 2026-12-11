@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { BackToTop } from "@/components/BackToTop";
 import {
   CaseCallout,
@@ -8,6 +9,10 @@ import {
 } from "@/components/CaseStudy";
 import { ExpandableImage } from "@/components/ExpandableImage";
 import { OutlineButton } from "@/components/OutlineButton";
+
+export const metadata: Metadata = {
+  title: "NaviPath: AI-Assisted Mitosis Search",
+};
 
 export default function NaviPathPage() {
   return (

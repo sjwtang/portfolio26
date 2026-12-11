@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { Metadata } from "next";
 import { BackToTop } from "@/components/BackToTop";
 import {
   CaseCallout,
@@ -8,6 +9,10 @@ import {
   CaseTextBlock,
 } from "@/components/CaseStudy";
 import { ExpandableImage } from "@/components/ExpandableImage";
+
+export const metadata: Metadata = {
+  title: "ACME: Credit Card Fraud Dashboard",
+};
 
 const finals = [
   {

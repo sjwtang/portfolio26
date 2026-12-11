@@ -118,7 +118,7 @@ export default function HomePage() {
           >
             Oracle
           </a>
-          . With an M.S. in Human Factors &amp; Ergonomics (UX Concentration),
+          . With an M.S. in Human Factors &amp; Ergonomics,
           she brings a{" "}
           <span className="intro-highlight">human factors perspective</span>{" "}
           to

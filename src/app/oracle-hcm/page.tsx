@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { BackToTop } from "@/components/BackToTop";
 import {
   CaseCallout,
@@ -7,6 +8,10 @@ import {
   CaseTextBlock,
 } from "@/components/CaseStudy";
 import { ExpandableImage } from "@/components/ExpandableImage";
+
+export const metadata: Metadata = {
+  title: "Oracle HCM: Nurse Self-Scheduling",
+};
 
 export default function OraclePage() {
   return (

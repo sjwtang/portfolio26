@@ -22,6 +22,7 @@ export function ExpandableCaptionProvider({
   children,
 }: {
   caption?: string;
+  captionClassName?: string;
   children: ReactNode;
 }) {
   return (
@@ -41,6 +42,7 @@ type ExpandableImageProps = {
   className?: string;
   style?: CSSProperties;
   caption?: string;
+  captionClassName?: string;
   quality?: number;
   sizes?: string;
   unoptimized?: boolean;
@@ -56,6 +58,7 @@ export function ExpandableImage({
   className,
   style,
   caption,
+  captionClassName,
   quality,
   sizes,
   unoptimized = false,
@@ -151,7 +154,10 @@ export function ExpandableImage({
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={src} alt={alt} className="image-lightbox-img" />
                 {lightboxCaption ? (
-                  <p id={captionId} className="image-lightbox-caption">
+                  <p
+                    id={captionId}
+                    className={`image-lightbox-caption${captionClassName ? ` ${captionClassName}` : ""}`}
+                  >
                     {lightboxCaption}
                   </p>
                 ) : null}
