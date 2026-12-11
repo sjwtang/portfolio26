@@ -55,7 +55,7 @@ html {
 
 body {
   margin: 0;
-  background: #fff;
+  background: #f7f3eb;
   color: var(--color-text);
   font-family: "Inter Display", "Inter", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
