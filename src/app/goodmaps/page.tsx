@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { BackToTop } from "@/components/BackToTop";
 import {
+  CaseCallout,
   CaseHero,
   CaseImage,
   CaseSectionLabel,
@@ -92,7 +93,7 @@ export default function GoodMapsPage() {
           { label: "Role", value: "UX Designer" },
           {
             label: "Collaborators",
-            value: "Senior UX Designer, UX Researcher and Human Factors Specialist, UI Designer, Product Manager, Engineers",
+            value: "Senior UX Designer, UX Researcher and Human Factors Specialist, UI Designer, Product Manager, Software Engineers",
           },
         ]}
         metaRight={[
@@ -108,10 +109,10 @@ export default function GoodMapsPage() {
           "Wireframing",
           "Prototyping",
           "Interaction Design",
+          "Accessibility Design",
           "User Acceptance Testing",
           "Focus Groups",
-          "In-depth Interviews",
-          "Component Usage & Patterns"
+          "In-depth Interviews"
         ]}
       />
 
@@ -271,6 +272,12 @@ export default function GoodMapsPage() {
             </strong>{" "} </li>
           </ol>
         </CaseTextBlock>
+        <CaseCallout caption="Problem statement">
+          <p className="lead">
+            How might we make <strong>indoor navigation intuitive and accessible </strong> for people with diverse abilities and needs?
+          </p>
+        </CaseCallout>
+
 
         <hr className="case-divider" />
 
@@ -551,7 +558,7 @@ export default function GoodMapsPage() {
                 style={{ width: 245, maxWidth: "100%", height: "auto" }}
               />
             </div>
-            <figure className="gm-navigation-feature-photo">
+            <figure className="gm-navigation-feature-photo case-photo-with-credit">
               <ExpandableImage
                 src="/images/gm-bvi-airport.webp"
                 alt="Man walking with a cane through a transit station"
@@ -561,7 +568,9 @@ export default function GoodMapsPage() {
                 quality={100}
                 style={{ width: "100%", height: "100%", objectFit: "cover" }}
               />
-              <figcaption>Renascença, Manuel De Almei  da/Lusa</figcaption>
+              <span className="case-photo-credit">
+                Photo source: Renascença, Manuel De Almei  da/Lusa
+              </span>
             </figure>
           </div>
         </section>
@@ -647,18 +656,18 @@ export default function GoodMapsPage() {
               My first in-house, end-to-end product launch taught me how to
               navigate cross-functional collaboration, incorporate diverse
               perspectives, and move a design forward alongside other designers
-              and stakeholders
+              and stakeholders.
             </li>
             <li>
               Testing assumptions early helped uncover gaps in my thinking,
               challenge initial design decisions, and guide the product toward
-              solutions better grounded in user needs
+              solutions better grounded in user needs.
             </li>
             <li>
               I learned to critically evaluate user feedback and stakeholder
               input rather than act on every request at face value, balancing
               competing priorities while advocating for a thoughtful user
-              experience
+              experience.
             </li>
           </ul>
         </CaseTextBlock>

@@ -34,21 +34,20 @@ export default function NaviPathPage() {
             <ul className="case-tldr-list">
               <li>
                 <strong>Problem:</strong> Pathologists spend time navigating
-                digitized tissue scans to locate mitoses and need to retain
-                control when working with AI recommendations.
+                digitized tissue scans to locate mitoses. While AI-assisted solutions may help streamline the process, tools need to be designed to retain human
+                control and trust when working with such recommendations.
               </li>
               <li>
                 <strong>What I did:</strong> Led UX research and design for
                 NaviPath, an AI-assisted navigation tool that guides
                 pathologists through tissue scans using filterable
-                recommendations. Synthesized user interviews, prototyped with
-                engineers, and planned and moderated usability tests.
+                recommendations. Synthesized user interviews, iterated on design solutions, and planned and moderated usability tests to validate the design.
               </li>
               <li>
                 <strong>Outcome:</strong> In a study with 15 pathologists,
                 NaviPath significantly improved navigation efficiency,
-                precision, and recall (p&lt;0.05). The resulting paper received
-                an ACM CHI 2023 Honorable Mention.
+                precision, and recall (p&lt;0.05). The resulting publication received
+                an Honorable Mention at ACM CHI 2023.
               </li>
             </ul>
             <div className="case-tldr-actions">
@@ -60,13 +59,14 @@ export default function NaviPathPage() {
         }
         metaLeft={[
           { label: "Role", value: "UX Designer" },
-          { label: "Collaborators", value: "Hongyan Gu" },
+          { label: "Collaborators", value: "Ph.D. Researcher & Project Lead" },
         ]}
         metaRight={[
           { label: "Timeline", value: "Jan 2022 – Apr 2022" },
           { label: "Tools", value: "Adobe XD, Miro" },
         ]}
         skills={[
+          "UX Research",
           "Personas",
           "User Flows",
           "Wireframing",
@@ -80,32 +80,13 @@ export default function NaviPathPage() {
 
         <CaseTextBlock>
           <h2>
-            Honorable mention at ACM Conference on Human Factors in Computing
-            Systems (CHI) 2023
-          </h2>
-          <p>
-            Access this project&apos;s publication, “Augmenting Pathologists with
-            NaviPath: Design and Evaluation of a Human-AI Collaborative
-            Navigation System“ at the ACM digital library.
-          </p>
-          <p>
-            <OutlineButton href="https://dl.acm.org/doi/10.1145/3544548.3580694">
-              See publication
-            </OutlineButton>
-          </p>
-        </CaseTextBlock>
-
-        <hr className="case-divider" />
-
-        <CaseTextBlock>
-          <h2>
             Overview: helping pathologists optimize the mitosis-identifying
             process
           </h2>
           <p>
             Areas of mitosis can suggest the presence of meningioma, which is
             something pathologists routinely check for when evaluating digitized
-            tissue scans. To leverage artificial intelligence in the medical
+            tissue scans. To leverage the help of artificial intelligence in the medical
             domain, we sought to design a tool that could help pathologists find
             mitoses more efficiently.
           </p>
@@ -117,17 +98,29 @@ export default function NaviPathPage() {
             magnification with AI recommendations.
           </p>
           <p>
-            Overall, we found that navigation efficiency, participant precision,
-            and recall for identifying target pathology patterns were
-            significantly improved (p&lt;0.05) using NaviPath.
-          </p>
-          <p>
-            As a UX designer, I led the research and design process from
+            As a UX designer, I led the user research and design process from
             synthesizing user research, designing a prototype, and moderating
             usability tests to uncover insights on how pathologists interact with
             AI systems.
           </p>
         </CaseTextBlock>
+
+        <CaseImage caption="Reviewing tissue slides and identifying mitotic figures in a digital pathology viewer" framed>
+          <div className="case-photo-with-credit">
+            <ExpandableImage
+              src="/images/np-person-viewing-pathology.jpeg"
+              alt="Person reviewing digital tissue slides"
+              width={1365}
+              height={768}
+              fillTrigger
+              style={{ width: "100%", height: "auto" }}
+              unoptimized
+            />
+            <span className="case-photo-credit">
+              Photo source: Philips IntelliSite Pathology Solution
+            </span>
+          </div>
+        </CaseImage>
 
         <hr className="case-divider" />
 
@@ -150,6 +143,19 @@ export default function NaviPathPage() {
             </li>
             <li>Search systematically in high magnifications</li>
           </ol>
+        </CaseTextBlock>
+
+        <CaseImage
+          src="/images/np-interview-data.png"
+          alt="Interview data showing pathologist navigation patterns"
+          width={1525}
+          height={280}
+          framed
+          objectFit="cover"
+          unoptimized
+        />
+
+        <CaseTextBlock>
           <p>
             Using this data, I created a post-graduate year 4 pathology resident
             persona to guide our focus on the target users.
@@ -185,8 +191,8 @@ export default function NaviPathPage() {
 
         <CaseCallout caption="Problem statement">
           <p className="lead">
-            How might we implement a navigation system that can provide AI
-            recommendations to pathologists identifying mitosis, without
+            How might we implement a <strong>navigation system that can provide AI
+              recommendations to pathologists</strong> identifying mitosis, without
             disrupting their current workflow?
           </p>
         </CaseCallout>
@@ -209,7 +215,7 @@ export default function NaviPathPage() {
         </CaseTextBlock>
 
         <CaseImage
-          caption="User tasks and flows demonstrate interactions with the magnification levels"
+          caption="User tasks and flow (snapshot) demonstrate interactions with the magnification levels"
           framed
           frameStyle={{
             flexDirection: "column",
@@ -228,9 +234,9 @@ export default function NaviPathPage() {
           />
           <ExpandableImage
             src="/images/np-requirements.jpg"
-            alt="System requirements board"
-            width={1209}
-            height={287}
+            alt="User flow snapshot"
+            width={1581}
+            height={768}
             fillTrigger
             style={{ width: "100%", height: "auto" }}
           />
@@ -239,25 +245,20 @@ export default function NaviPathPage() {
         <CaseTextBlock>
           <h2>A need for a multi-faceted, self-explainable, and adjustable system</h2>
           <p>
-            System design requirements shifted as we continued to uncover user
-            needs and technical constraints. These requirements included the
-            system being multi-faceted, self-explainable, and adjustable.
-          </p>
-          <p>
             We also had to prioritize a couple of points across different
-            dimensions:
+            dimensions as system requirements shifted throughout the design process. We needed to consider:
           </p>
           <ol>
             <li>
-              Considering users: how do we logically present the recommendations
+              <strong>Considering users:</strong> how do we logically present the recommendations
               to pathologists?
             </li>
             <li>
-              Considering human-computer interaction: what designs can properly
+              <strong>Considering human-computer interaction:</strong> what designs can properly
               convey our intended function?
             </li>
             <li>
-              Considering AI: what is needed for mitosis detection and how can we
+              <strong>Considering AI:</strong> what is needed for mitosis detection and how can we
               justify our recommendations?
             </li>
           </ol>
@@ -267,21 +268,49 @@ export default function NaviPathPage() {
 
         <CaseTextBlock>
           <CaseSectionLabel>DESIGN</CaseSectionLabel>
-          <h2>Iterating on the navigation experience</h2>
+          <h2>Exploring navigation across tissue and cell views</h2>
           <p>
             Wireframes for the tissue and cell levels helped fuel exploration
             around how to incorporate potential elements of the system based on
-            research. We iterated on prioritized features such as recommendation
+            research. We iterated on prioritized features based on research findings, such as recommendation
             hotspots and criteria filters.
           </p>
         </CaseTextBlock>
 
         <CaseImage
-          src="/images/np-wireframes.png"
-          alt="Sketched, low-fidelity wireframes"
-          width={1211}
-          height={1307}
-          caption="Low-fidelity wireframes of the system interface and recommendation slider"
+          caption="Wireframes showing recommendation boxes and action sidebar"
+          framed
+          frameStyle={{
+            flexDirection: "column",
+            gap: 20,
+            alignItems: "center",
+            justifyContent: "flex-start",
+          }}
+        >
+          <ExpandableImage
+            src="/images/np-recommendations.png"
+            alt="NaviPath recommendation hotspots"
+            width={1220}
+            height={768}
+            fillTrigger
+            style={{ width: "100%", height: "auto" }}
+          />
+          <ExpandableImage
+            src="/images/np-criteria.png"
+            alt="NaviPath mitosis criteria filters"
+            width={1222}
+            height={768}
+            fillTrigger
+            style={{ width: "100%", height: "auto" }}
+          />
+        </CaseImage>
+
+        <CaseImage
+          src="/images/np-criteria-iterations.png"
+          alt="Iterations of criteria to filter recommendations"
+          width={1387}
+          height={389}
+          caption="Iterations of criteria to filter recommendations"
           framed
         />
 
@@ -300,7 +329,7 @@ export default function NaviPathPage() {
           alt="Design iterations of the system interface"
           width={1211}
           height={1155}
-          caption="Design iterations of the system interface"
+          caption="Design iterations of the system interface across different magnification levels"
           framed
         />
 
@@ -308,24 +337,22 @@ export default function NaviPathPage() {
 
         <CaseTextBlock>
           <CaseSectionLabel>TEST</CaseSectionLabel>
-          <h2>Understanding pain points and mental models</h2>
-          <p>The goals of usability testing included:</p>
+          <h2>Evaluating workflows, usability, and user expectations</h2>
+          <p>To validate the proposed designs, I developed a usability testing discussion guide and moderated sessions with four participants. The study focused on three key areas:</p>
           <ol>
             <li>
-              Checking if users could understand and use the criteria provided by
-              the system
+              Assessing whether pathologists could understand and apply the criteria presented by the system
             </li>
             <li>
               Determining whether the assumptions about the users&apos; workflow
               correspond with the users&apos; mental models, and
             </li>
             <li>
-              Exploring whether there are any design inconsistencies or pain
-              points within the user interface or interactions.
+              Identifying inconsistencies, usability issues, and friction points across the interface and interactions.
             </li>
           </ol>
           <p>
-            The session consisted of four parts: a project overview, system
+            The session was structured in four parts: a project overview, system
             function section, co-design session, and design review.
           </p>
         </CaseTextBlock>
@@ -338,12 +365,16 @@ export default function NaviPathPage() {
           caption="Moderating usability testing sessions at the lab"
           framed
         />
-
+        <CaseTextBlock>
+          <p>
+            A key finding focused around recommendations: one participant mentioned the “cellular intensity” criterion was not as relevant to the recommendations as the others. Additionally, we found that it would be more understandable to word the criterion of “mitosis uncertainty” as “mitosis certainty,” which was a theme observed across multiple sessions.
+          </p>
+        </CaseTextBlock>
         <hr className="case-divider" />
 
         <CaseTextBlock>
           <CaseSectionLabel>TEST</CaseSectionLabel>
-          <h2>Working sessions with pathologists</h2>
+          <h2>Assessing accuracy and workflow efficiency of human-AI collaboration</h2>
           <p>
             We shifted our focus from testing ease of use to evaluating accuracy
             and effectiveness when using the system. The next round of testing
@@ -385,9 +416,9 @@ export default function NaviPathPage() {
           <CaseSectionLabel>FINDINGS</CaseSectionLabel>
           <h2>Greater efficiency and better performance with NaviPath</h2>
           <p>
-            We found that NaviPath produced significantly better performance
-            compared to manual navigation and higher precision and recall
-            compared to the AI-only system.
+            We found that <strong>NaviPath produced significantly better performance
+              compared to manual navigation and higher precision and recall
+              compared to the AI-only system</strong>.
           </p>
           <p>
             Though participants spent more time on average using NaviPath, they
@@ -408,7 +439,7 @@ export default function NaviPathPage() {
             <CaseTextBlock>
               <CaseSectionLabel>THE SOLUTION</CaseSectionLabel>
               <h2 id="final-shipped-designs">
-                Streamlining an assisted mitoses search workflow
+                Combining AI recommendations with pathologist expertise
               </h2>
             </CaseTextBlock>
 
@@ -416,23 +447,67 @@ export default function NaviPathPage() {
               <ExpandableImage
                 src="/images/np-final.png"
                 alt="Final NaviPath interface"
-                width={546}
-                height={314}
-                style={{ width: 546, maxWidth: "100%", height: "auto" }}
+                width={768}
+                height={874}
+                fillTrigger
+                style={{ width: "100%", maxWidth: "100%", height: "auto" }}
               />
               <div className="np-final-copy">
                 <p className="np-final-title">
-                  Identifying Mitoses using NaviPath
+                  Exploring tissue with AI-guided recommendations
                 </p>
-                <p className="np-final-desc">
-                  AI recommendations and flexibility in toggling various
-                  cellular criteria enhance the ability to find areas of
-                  mitoses in digitized tissue scans.
+                <p>
+                  AI-generated recommendations highlight potential areas of interest at both the tissue and cellular levels, allowing pathologists to progressively examine regions in greater detail.
                 </p>
               </div>
             </div>
           </div>
         </section>
+
+        <figure className="np-pathologist-background">
+          <ExpandableImage
+            src="/images/np-pathologist-photo.jpeg"
+            alt="Microscope and computer in a pathology lab"
+            width={1456}
+            height={768}
+            fillTrigger
+            quality={100}
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+          />
+          <div className="np-cell-level-overlay">
+            <ExpandableImage
+              src="/images/np-cell-level.png"
+              alt="NaviPath cell-level interface"
+              width={1363}
+              height={768}
+              fillTrigger
+              quality={100}
+              style={{ width: "100%", height: "auto" }}
+            />
+          </div>
+        </figure>
+
+        <CaseTextBlock>
+          <h2>
+            Impact
+          </h2>
+          <p>
+            The resulting paper, “Augmenting Pathologists with
+            NaviPath: Design and Evaluation of a Human-AI Collaborative
+            Navigation System“, received an <strong className="text-semibold">Honorable Mention at ACM CHI 2023</strong>. Access is available via the ACM digital library.
+          </p>
+          <p>
+            Overall, we found that navigation efficiency, participant precision,
+            and recall for identifying target pathology patterns were
+            significantly improved (p&lt;0.05) using NaviPath.</p>
+          <p>
+            <OutlineButton href="https://dl.acm.org/doi/10.1145/3544548.3580694">
+              Access publication
+            </OutlineButton>
+          </p>
+
+        </CaseTextBlock>
+        <hr className="case-divider" />
 
         <CaseTextBlock>
           <CaseSectionLabel>REFLECTION</CaseSectionLabel>
