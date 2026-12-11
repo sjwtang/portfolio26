@@ -100,7 +100,7 @@ export default function AboutPage() {
           <p>
             Prior to college, I thought design was purely an aesthetic thing.
             Equipped with a background in cognitive science and statistics, I
-            initially aimed for a career in research: memory and habits are among
+            initially aimed for a career in academic research: memory and habits are among
             my top interests and I enjoy learning about how they shape our
             everyday lives.
           </p>
