@@ -1,6 +1,12 @@
 import Image from "next/image";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "About Shirley",
+};
 
 const experience = [
+  { role: "UX Designer & Analyst - Contractor", rest: "@ Ipsos (Present)" },
   { role: "UX Designer", rest: "@ Oracle (2026)" },
   { role: "UX Design Intern", rest: "@ Oracle (2025)" },
   { role: "UX Designer", rest: "@ GoodMaps (2022 – 2024)" },

@@ -92,9 +92,8 @@ export default function AcmePage() {
                 workflows.
               </li>
               <li>
-                <strong>Outcome:</strong> Refined the prototype through
-                stakeholder feedback, adding a dashboard entry point for
-                assistance and simplifying the performance visualizations.
+                <strong>Outcome:</strong> Produced a high-fidelity prototype of an investigator call center dashboard, refined through
+                stakeholder feedback.
               </li>
             </ul>
             <div className="case-tldr-actions">
@@ -119,7 +118,7 @@ export default function AcmePage() {
           "Wireframing",
           "Prototyping",
           "Data Visualization",
-          "Interaction Design",
+          "Semantic Interaction Design",
           "Gamification",
         ]}
       />
@@ -133,22 +132,29 @@ export default function AcmePage() {
             activity
           </h2>
           <p>
-            ACME is a fictitious San Jose based decision analytics company,
-            working with credit card companies to screen transactions and call
+            As part of my interaction design course in my graduate program, I explored designing a dashboard for ACME, a fictitious decision analytics company working with credit card companies to screen transactions and call
             out fraudulent activity.
-          </p>
-          <p>
-            As part of an interaction design course in my graduate program, this
-            project focused on crafting and gamifying a new experience to
+            This project focused on crafting and gamifying a new experience to
             streamline the investigator experience of responding to customers and
             resolving cases.
           </p>
           <p>
-            As a UX designer, I designed a dashboard to aid investigators with
+            As a UX designer, I created a dashboard to aid investigators with
             their day-to-day case loads and workflows, enabling them to quickly
             solve cases with high accuracy.
           </p>
         </CaseTextBlock>
+
+        <CaseImage
+          src="/images/acme-overview-call-center.jpg"
+          alt="Investigators processing cases at a call center"
+          width={1152}
+          height={768}
+          caption="Investigators processing cases at a call center"
+          framed
+          quality={100}
+          unoptimized
+        />
 
         <hr className="case-divider" />
 
@@ -404,7 +410,8 @@ export default function AcmePage() {
                     alt={item.alt}
                     width={item.width}
                     height={item.height}
-                    style={{ width: 662, maxWidth: "100%", height: "auto" }}
+                    fillTrigger
+                    style={{ width: "100%", maxWidth: "100%", height: "auto" }}
                   />
                   <div className="acme-final-copy">
                     <p className="acme-final-title">{item.title}</p>
