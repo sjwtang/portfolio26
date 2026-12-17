@@ -21,6 +21,13 @@ const links: {
   },
 ];
 
+const projectPaths = [
+  "/oracle-hcm",
+  "/goodmaps",
+  "/acme",
+  "/navipath",
+] as const;
+
 export function Header() {
   const pathname = usePathname();
 
@@ -44,7 +51,12 @@ export function Header() {
               const active =
                 !link.external &&
                 (link.href === "/"
-                  ? pathname === "/"
+                  ? pathname === "/" ||
+                    projectPaths.some(
+                      (projectPath) =>
+                        pathname === projectPath ||
+                        pathname.startsWith(`${projectPath}/`),
+                    )
                   : pathname.startsWith(link.href));
               const className = link.button
                 ? "btn btn-tertiary"
@@ -67,7 +79,12 @@ export function Header() {
               }
 
               return (
-                <Link key={link.href} href={link.href} className={className}>
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={className}
+                  aria-current={active ? "page" : undefined}
+                >
                   {link.label}
                 </Link>
               );
