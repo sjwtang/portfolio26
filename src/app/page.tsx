@@ -43,7 +43,7 @@ const projects: {
       badgeHeight: 40,
       title: "GoodMaps: Indoor Navigation",
       description:
-        "Redesigning indoor navigation to help people with diverse accessibility needs confidently navigate unfamiliar spaces",
+        "Reimagining indoor navigation to help people with diverse accessibility needs confidently navigate unfamiliar spaces",
       tags: ["Accessibility", "B2C", "Navigation", "Mobile"],
       imageBadge: {
         label: "Surpassed MAU target by 250%",
@@ -62,7 +62,7 @@ const projects: {
       badgeHeight: 40,
       title: "ACME: Credit Card Fraud Dashboard",
       description:
-        "Designing a workflow that helps fraud investigators review and resolve suspicious transactions",
+        "Building a dashboard that helps fraud investigators review and resolve suspicious transactions",
       tags: ["AI", "Enterprise", "Data Visualization", "Web"],
     },
     {
@@ -139,7 +139,7 @@ export default function HomePage() {
         >
           With a background in UX design and human factors, I&apos;ve worked across enterprise and consumer products, including healthcare scheduling tools and indoor wayfinding.
           <span className="sentence-break" aria-hidden="true" />
-          I like taking the time to understand the people and circumstances behind a problem before jumping into solutions.
+          I take the time to understand the people and circumstances behind a problem before jumping into solutions.
         </p>
       </section>
 
