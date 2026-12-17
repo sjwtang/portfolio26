@@ -43,7 +43,7 @@ const projects: {
       badgeHeight: 40,
       title: "GoodMaps: Indoor Navigation",
       description:
-        "Reimagining indoor navigation to help people with diverse accessibility needs confidently navigate unfamiliar spaces",
+        "Reimagining indoor wayfinding to help people with diverse accessibility needs navigate unfamiliar spaces",
       tags: ["Accessibility", "B2C", "Navigation", "Mobile"],
       imageBadge: {
         label: "Surpassed MAU target by 250%",
@@ -62,7 +62,7 @@ const projects: {
       badgeHeight: 40,
       title: "ACME: Credit Card Fraud Dashboard",
       description:
-        "Building a dashboard that helps fraud investigators review and resolve suspicious transactions",
+        "Building a workspace that assists fraud investigators in reviewing and resolving suspicious transactions",
       tags: ["AI", "Enterprise", "Data Visualization", "Web"],
     },
     {
@@ -98,9 +98,9 @@ export default function HomePage() {
             color: "#302A27",
           }}
         >
-          <strong>
+          <span style={{ fontWeight: 600 }}>
             I enjoy creating experiences that make everyday life a little better.
-          </strong>
+          </span>
           <svg
             className="smiley-doodle"
             viewBox="15 15 28 28"
