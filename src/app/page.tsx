@@ -94,11 +94,38 @@ export default function HomePage() {
           style={{
             fontSize: 24,
             lineHeight: "28.8px",
-            margin: "0 0 18px",
+            margin: "0 0 28.8px",
             color: "#302A27",
           }}
         >
-          Shirley creates meaningful experiences that inspire, empower, and make a lasting impact.
+          I enjoy creating experiences that make everyday life a little better.
+          <svg
+            className="smiley-doodle"
+            viewBox="15 15 28 28"
+            aria-hidden="true"
+          >
+            <path
+              d="M20.3 20.8C20.8 19.4 22.1 19.1 23.1 20.3"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.8"
+              strokeLinecap="round"
+            />
+            <path
+              d="M33.2 20.3C34.1 19.1 35.6 19.3 36 20.6"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.8"
+              strokeLinecap="round"
+            />
+            <path
+              d="M18.5 30.9C22.5 36.7 32.1 38 38.1 30.8"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.8"
+              strokeLinecap="round"
+            />
+          </svg>
         </p>
         <p
           style={{
@@ -108,21 +135,9 @@ export default function HomePage() {
             color: "#302A27",
           }}
         >
-          Previously, she designed{" "}
-          <span className="intro-highlight">AI-assisted workflows</span> at{" "}
-          <a
-            className="link-blue"
-            href="https://www.oracle.com/human-capital-management/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Oracle
-          </a>
-          . With an M.S. in Human Factors &amp; Ergonomics,
-          she brings a{" "}
-          <span className="intro-highlight">human factors perspective</span>{" "}
-          to
-          enterprise, healthcare, and accessibility-focused work.
+          With a background in UX design and human factors, I&apos;ve worked across enterprise and consumer products, including healthcare scheduling tools and indoor wayfinding.
+          <span className="sentence-break" aria-hidden="true" />
+          I like taking the time to understand the people and circumstances behind a problem before jumping into solutions.
         </p>
       </section>
 
