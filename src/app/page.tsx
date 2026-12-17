@@ -98,7 +98,9 @@ export default function HomePage() {
             color: "#302A27",
           }}
         >
-          I enjoy creating experiences that make everyday life a little better.
+          <strong>
+            I enjoy creating experiences that make everyday life a little better.
+          </strong>
           <svg
             className="smiley-doodle"
             viewBox="15 15 28 28"
