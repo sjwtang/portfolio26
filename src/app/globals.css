@@ -1263,6 +1263,24 @@ img {
   gap: 16px;
 }
 
+.case-study {
+  --case-text-inset: clamp(24px, 5vw, 80px);
+}
+
+.case-study .case-text-block,
+.case-study .case-hero-copy,
+.case-study .case-meta,
+.case-study .case-skills,
+.case-study .case-tldr-wrap,
+.case-study .btn-back-to-top {
+  margin-inline: var(--case-text-inset);
+}
+
+.case-study .case-divider {
+  width: auto;
+  margin-inline: var(--case-text-inset);
+}
+
 .case-figure {
   display: flex;
   flex-direction: column;
@@ -1434,7 +1452,10 @@ img {
 }
 
 .case-tldr-jump {
-  display: inline;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  position: relative;
   font-size: 1rem;
   font-weight: 600;
   line-height: 1.5;
@@ -1442,16 +1463,38 @@ img {
   background: transparent;
   border: none;
   padding: 0;
-  text-decoration: underline;
+  text-decoration: none;
   text-underline-offset: 3px;
   box-shadow: none;
   border-radius: 0;
 }
 
+.case-tldr-jump .btn-icon {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.case-tldr-jump .btn-icon svg {
+  width: 1em;
+  height: 1em;
+  flex: 0 0 auto;
+  vertical-align: -0.125em;
+}
+
 .case-tldr-jump:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  text-decoration: none;
   background: transparent;
+}
+
+.case-tldr-jump::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: currentColor;
 }
 
 #final-shipped-designs,
@@ -1776,6 +1819,11 @@ img {
   width: 100%;
 }
 
+.case-study .np-final-designs-inner .np-final {
+  width: auto;
+  margin-inline: var(--case-text-inset);
+}
+
 .np-final-copy {
   display: flex;
   flex-direction: column;
@@ -1810,7 +1858,7 @@ img {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: min(72%, 760px);
+  width: min(calc(100vw - 2 * var(--case-pad)), var(--case-max));
   transform: translate(-50%, -50%);
   border-radius: 8px;
   box-shadow: 0 12px 32px rgba(48, 42, 39, 0.28);
@@ -1822,9 +1870,6 @@ img {
     grid-template-columns: 1fr;
   }
 
-  .np-cell-level-overlay {
-    width: 82%;
-  }
 }
 
 .np-final-title,

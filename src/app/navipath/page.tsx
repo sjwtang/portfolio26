@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function NaviPathPage() {
   return (
-    <article>
+    <article className="case-study">
       <CaseHero
         title="NaviPath: AI-Assisted Mitosis Search"
         subtitle="Integrating artificial intelligence to enhance pathologist workflows in identifying mitoses"
@@ -501,7 +501,10 @@ export default function NaviPathPage() {
             and recall for identifying target pathology patterns were
             significantly improved (p&lt;0.05) using NaviPath.</p>
           <p>
-            <OutlineButton href="https://dl.acm.org/doi/10.1145/3544548.3580694">
+            <OutlineButton
+              href="https://dl.acm.org/doi/10.1145/3544548.3580694"
+              className="case-tldr-jump"
+            >
               Access publication
             </OutlineButton>
           </p>

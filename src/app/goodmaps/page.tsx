@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function GoodMapsPage() {
   return (
-    <article>
+    <article className="case-study">
       <CaseHero
         title="GoodMaps: Indoor Navigation"
         subtitle="Creating an accessible wayfinding app to navigate inside complex buildings"

@@ -171,7 +171,7 @@ export function CaseHero({
       </div>
 
       {skills && skills.length > 0 ? (
-        <div style={{ marginTop: 25 }}>
+        <div className="case-skills" style={{ marginTop: 25 }}>
           <p className="meta-label" style={{ width: "auto" }}>
             Skills
           </p>
@@ -192,7 +192,11 @@ export function CaseHero({
         </div>
       ) : null}
 
-      {tldr ? <div style={{ marginTop: 50 }}>{tldr}</div> : null}
+      {tldr ? (
+        <div className="case-tldr-wrap" style={{ marginTop: 50 }}>
+          {tldr}
+        </div>
+      ) : null}
 
       {divider ? <hr className="case-divider" style={{ marginTop: 50 }} /> : null}
 

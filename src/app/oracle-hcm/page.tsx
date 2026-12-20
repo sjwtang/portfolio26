@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function OraclePage() {
   return (
-    <article>
+    <article className="case-study">
       <CaseHero
         title="Oracle HCM: Nurse Self-Scheduling"
         subtitle="Helping nurses sign up for their desired shifts"

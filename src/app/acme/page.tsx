@@ -64,7 +64,7 @@ const finals = [
 
 export default function AcmePage() {
   return (
-    <article>
+    <article className="case-study">
       <CaseHero
         title="ACME: Credit Card Fraud Dashboard"
         subtitle="Supporting call center investigators to stop fraudulent credit card transactions"

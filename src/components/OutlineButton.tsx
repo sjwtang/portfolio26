@@ -23,22 +23,26 @@ export function OutlineButton({
   children,
   external = true,
   variant = "secondary",
+  className,
 }: {
   href: string;
   children: ReactNode;
   external?: boolean;
   variant?: "primary" | "secondary" | "tertiary";
+  className?: string;
 }) {
   return (
     <a
-      className={`btn btn-${variant}`}
+      className={`btn btn-${variant}${className ? ` ${className}` : ""}`}
       href={href}
       {...(external
         ? { target: "_blank", rel: "noopener noreferrer" }
         : null)}
     >
       {children}
-      <ExtArrowIcon />
+      <span className="btn-icon">
+        <ExtArrowIcon />
+      </span>
     </a>
   );
 }
