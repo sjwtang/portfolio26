@@ -1268,6 +1268,7 @@ img {
 }
 
 .case-study .case-text-block,
+.case-study .case-figure,
 .case-study .case-hero-copy,
 .case-study .case-meta,
 .case-study .case-skills,
@@ -1288,6 +1289,14 @@ img {
   margin: 0;
 }
 
+.case-study .gm-research-figure {
+  width: auto;
+}
+
+.gm-research-figure .expandable-image-trigger {
+  margin-inline: auto;
+}
+
 .case-image-frame {
   background: #f1eae2;
   border-radius: 8px;
@@ -1295,6 +1304,11 @@ img {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+.prose-case .case-image-frame p {
+  font-size: 16px;
+  line-height: 24px;
 }
 
 .case-photo-with-credit {
@@ -1337,7 +1351,7 @@ img {
   display: grid;
   grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
   align-items: start;
-  gap: var(--oracle-image-text-gap);
+  column-gap: 16px;
 }
 
 .case-image-frame.oracle-ai-schedule-text-left {
@@ -1369,8 +1383,8 @@ img {
 }
 
 .case-image-frame.oracle-ai-schedule-comparison > .oracle-ai-edits-image {
-  width: 87%;
-  justify-self: end;
+  width: 100%;
+  justify-self: start;
 }
 
 .case-image-frame.oracle-ai-schedule-comparison > .gm-sprint-image {
@@ -2045,6 +2059,7 @@ img {
   flex-direction: column;
   gap: 12px;
   width: 100%;
+  text-align: center;
 }
 
 .acme-final-title,

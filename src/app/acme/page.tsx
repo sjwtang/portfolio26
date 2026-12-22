@@ -384,11 +384,13 @@ export default function AcmePage() {
           framed
           caption="Pain points uncovered during stakeholder meeting"
         />
-        <p>
-          To address these concerns, I added an assist entry point to the
-          dashboard, explored different visualizations, and continued iterating
-          on designs and optimizing the experience based on the feedback.
-        </p>
+        <CaseTextBlock>
+          <p>
+            To address these concerns, I added an assist entry point to the
+            dashboard, explored different visualizations, and continued iterating
+            on designs and optimizing the experience based on the feedback.
+          </p>
+        </CaseTextBlock>
         <section
           className="acme-final-designs-section"
           aria-labelledby="final-shipped-designs"
@@ -415,7 +417,6 @@ export default function AcmePage() {
                   />
                   <div className="acme-final-copy">
                     <p className="acme-final-title">{item.title}</p>
-                    <p className="acme-final-desc">{item.description}</p>
                   </div>
                 </div>
               ))}

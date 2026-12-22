@@ -120,8 +120,8 @@ export default function GoodMapsPage() {
         <hr className="case-divider" />
 
         <figure
-          className="case-figure"
-          style={{ width: "fit-content", maxWidth: "100%", marginLeft: "auto", marginRight: "auto" }}
+          className="case-figure gm-research-figure"
+          style={{ maxWidth: "100%" }}
         >
           <ExpandableImage
             src="/images/gm-research.webp"

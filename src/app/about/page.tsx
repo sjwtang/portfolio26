@@ -104,22 +104,24 @@ export default function AboutPage() {
             designer.
           </p>
           <p>
-            Prior to college, I thought design was purely an aesthetic thing.
-            Equipped with a background in cognitive science and statistics, I
-            initially aimed for a career in academic research: memory and habits are among
-            my top interests and I enjoy learning about how they shape our
-            everyday lives.
+            I used to think design was purely an aesthetic thing.
+            Equipped with a background in cognitive science, I
+            initially aimed for a job in academic research: memory and habits are among
+            my top interests and I enjoy learning about how they shape our lives.
           </p>
           <p>
-            After joining a club&apos;s design project team out of curiosity, I
-            learned that design is far beyond the aesthetics: it in fact involves
-            problem solving, critical thinking, lots of collaboration, and so
-            much more. These aspects were a fresh perspective to an industry that
+            After joining a college club&apos;s project team out of curiosity, I
+            learned that design is beyond the aesthetics: it involves
+            solving real problems, thinking critically, lots of collaboration, and so
+            much more. These aspects were a fresh perspective to a career that
             I did not know existed, which soon became of great fascination to me.
           </p>
           <p>
+            I&apos;ve since continued my learnings through my graduate human factors program, where I did deep dives into the literature behind remote driving workstation designs, and based my graduate project on designing AI-powered wheelchair alerts.
+          </p>
+          <p>
             To me, design is about working with peers to create inspiring,
-            meaningful, and impactful experiences for the greater community.
+            meaningful, and impactful experiences for the community.
           </p>
         </div>
 
@@ -136,8 +138,8 @@ export default function AboutPage() {
 
         <div className="about-text-block">
           <p>
-            From designing in academia to the start-up space, I have cultivated a
-            strong skillset in problem solving, design thinking, and crafting user flows,
+            From designing in HCI labs to the start-up space, I have cultivated a
+            strong skillset in design thinking, crafting user flows, and informing my work using research insights,
             allowing me to build engaging user experiences that target desired
             audiences.
           </p>
